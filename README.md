@@ -11,36 +11,54 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198825274-c6a8d3ee-fb19-4641-b915-8d2e000c40a8.png)
+1.	Open Fusion 360, create a New Design, and set the document units to mm.
+2.	Select Create > Create Sketch and choose the XY (base) plane.
+ <img width="307" height="259" alt="image" src="https://github.com/user-attachments/assets/2c8d307c-3ae9-423e-b3f2-541b5f8c00ee" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+Create Sketch command
+3.	Draw a circle 50 diameter
+<img width="667" height="485" alt="image" src="https://github.com/user-attachments/assets/66ce03d8-90aa-487c-88ef-a41fd65077ae" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825282-0d3de4b8-b6d9-446a-ae2a-461955057399.png)
+ 
+4.	Draw another circle with diameter 30 and 12 mm and draw a line ,then use tangent to attach the two circle
 
-5.	Use inspect feature to measure the dimensions of sketch.
+ <img width="915" height="581" alt="image" src="https://github.com/user-attachments/assets/29618f66-ec06-4094-b89e-93933623316b" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825301-194365b4-69d2-42ad-8545-a68d3ca1f442.png)
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198825314-b90f6aba-da26-4f0d-8d61-a03e8ad0d765.png)
+5.	Mirror (optional, for symmetric features): go to Create > Mirror, click Objects and select the sketch curves to copy, click Mirror Line and select a sketch line or construction line, then click OK. Symmetry constraints keep both sides equal.
+ 
+<img width="974" height="506" alt="image" src="https://github.com/user-attachments/assets/161ec714-4940-4919-854a-d630cef661dd" />
 
-7.Use extrude option to convert 3D model from sketch
+6.	Use trim option to remove unwanted sketches.
+ 
+<img width="974" height="607" alt="image" src="https://github.com/user-attachments/assets/764ea1c8-a349-4fb9-ba9b-a70ab6ffc2e5" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825328-205fac21-1322-4d67-894b-6fd92e454e26.png)
 
-8.Use revolve option to convert 2D to 3D.
+7.	Use extrude option for thickness.
 
-![image](https://user-images.githubusercontent.com/113594316/198825337-455049de-f053-48b8-9dd0-ebeb189c0dde.png)
+<img width="707" height="505" alt="image" src="https://github.com/user-attachments/assets/37afdd42-0689-481c-8e3b-521dc4606f68" />
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198825351-b514a4e7-06af-4ee0-8197-e8267749f8a8.png)
+ 
 
-## OUTPUT:
+8.	Draw another circle 20 diameter and use cut option, to remove the part
+
+ 
+<img width="974" height="489" alt="image" src="https://github.com/user-attachments/assets/6f82ada5-f55b-4de9-b645-2a1fec361eef" />
+
+9.	Draw another circle of diameter 30mm and use cut option to remove (cut -6mm)
+10.	Save the design using Ctrl+S.
+11.	Select Design > Drawing > From Design.
+12.	Choose the drawing type and orientation as Manual and Landscape respectively.
+13.	Place the base view of the bracket on the sheet, add the top and side projected viewsand an isometric view, then add the dimensions.
+OUTPUT:
+
+ <img width="974" height="589" alt="image" src="https://github.com/user-attachments/assets/888edcc1-0da4-47b5-8a15-f0e779c6c9a7" />
+
+ 
+<img width="974" height="739" alt="image" src="https://github.com/user-attachments/assets/b69852d9-a2e3-4c9a-8331-177e4177bf16" />
+
 
 ## RESULT:
 
