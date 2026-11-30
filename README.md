@@ -45,7 +45,6 @@ Create Sketch command
 8.	Draw another circle 20 diameter and use cut option, to remove the part
 
  
-<img width="974" height="489" alt="image" src="https://github.com/user-attachments/assets/6f82ada5-f55b-4de9-b645-2a1fec361eef" />
 
 9.	Draw another circle of diameter 30mm and use cut option to remove (cut -6mm)
 10.	Save the design using Ctrl+S.
@@ -53,8 +52,7 @@ Create Sketch command
 12.	Choose the drawing type and orientation as Manual and Landscape respectively.
 13.	Place the base view of the bracket on the sheet, add the top and side projected viewsand an isometric view, then add the dimensions.
 OUTPUT:
-
- <img width="974" height="589" alt="image" src="https://github.com/user-attachments/assets/888edcc1-0da4-47b5-8a15-f0e779c6c9a7" />
+<img width="974" height="489" alt="image" src="https://github.com/user-attachments/assets/6f82ada5-f55b-4de9-b645-2a1fec361eef" />
 
  
 <img width="974" height="739" alt="image" src="https://github.com/user-attachments/assets/b69852d9-a2e3-4c9a-8331-177e4177bf16" />
