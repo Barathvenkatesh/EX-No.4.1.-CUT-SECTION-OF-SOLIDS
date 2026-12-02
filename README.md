@@ -43,11 +43,11 @@ REQUIREMENTS:
 
 10. save the design using ctrl + s.
 
-11. select design, then drawing and click on from design.
+11. select design then drawing and click on from design.
 
 12. choose the drawing type as manual and orientation as landscape.
 
-13. place the base view of the model on the drawing sheet. add the top view, side projected view and isometric view. finally, add the required dimensions.
+13. place the base view of the model on the drawing sheet. add the top view side projected view and isometric view. finally add the required dimensions.
 
 <img width="1038" height="625" alt="WhatsApp Image 2026-12-02 at 10 20 14 PM (4)" src="https://github.com/user-attachments/assets/37d4e455-526d-4314-8fa5-039ef5375536" />
 
