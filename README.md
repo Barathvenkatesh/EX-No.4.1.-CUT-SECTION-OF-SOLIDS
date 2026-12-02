@@ -1,64 +1,62 @@
-# EX No.4.1. CUT SECTION OF SOLIDS
-## DATE:12-10-2026
+# EX. NO.4.1. CUT SECTION OF SOLIDS
 
-## AIM
-To create the solid model from given drawing and section the solid model
+## DATE: 12-10-2026
 
-## REQUIREMENTS: 
-1. Autodesk fusion 360
-2. Windows 10
-3.16 GB of RAM (integrated graphics recommend 1 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+## AIM:
+
+to create a solid model from the given drawing and section the solid model using autodesk fusion 360.
+
+## REQUIREMENTS:
+
+1. autodesk fusion 360
+2. windows 10
+3. 16 gb of ram (integrated graphics recommended 1 gb or more)
+4. 2.5 mbps or faster download and 500 kbps or faster upload
 
 ## PROCEDURE:
 
-1.	Open Fusion 360, create a New Design, and set the document units to mm.
-2.	Select Create > Create Sketch and choose the XY (base) plane.
- <img width="307" height="259" alt="image" src="https://github.com/user-attachments/assets/2c8d307c-3ae9-423e-b3f2-541b5f8c00ee" />
+1. open autodesk fusion 360, create a new design and set the document units to mm.
 
-Create Sketch command
-3.	Draw a circle 50 diameter
-<img width="667" height="485" alt="image" src="https://github.com/user-attachments/assets/66ce03d8-90aa-487c-88ef-a41fd65077ae" />
+2. select create and click on create sketch. choose the xy plane as the base plane.
 
- 
-4.	Draw another circle with diameter 30 and 12 mm and draw a line ,then use tangent to attach the two circle
+3. draw a circle with a diameter of 50 mm using the circle tool.
 
- <img width="915" height="581" alt="image" src="https://github.com/user-attachments/assets/29618f66-ec06-4094-b89e-93933623316b" />
+4. draw another circle with a diameter of 30 mm and the required 12 mm measurement. draw a line and use the tangent constraint to connect the two circles.
 
 
-
-5.	Mirror (optional, for symmetric features): go to Create > Mirror, click Objects and select the sketch curves to copy, click Mirror Line and select a sketch line or construction line, then click OK. Symmetry constraints keep both sides equal.
- 
-<img width="974" height="506" alt="image" src="https://github.com/user-attachments/assets/161ec714-4940-4919-854a-d630cef661dd" />
-
-6.	Use trim option to remove unwanted sketches.
- 
-<img width="974" height="607" alt="image" src="https://github.com/user-attachments/assets/764ea1c8-a349-4fb9-ba9b-a70ab6ffc2e5" />
+5. use the mirror option if required to create the symmetric features. select the sketch curves and mirror line, then click ok.
 
 
-7.	Use extrude option for thickness.
+6. use the trim option to remove the unwanted sketch portions and complete the required shape.
 
-<img width="707" height="505" alt="image" src="https://github.com/user-attachments/assets/37afdd42-0689-481c-8e3b-521dc4606f68" />
 
- 
+7. use the extrude option to give thickness to the sketch and create the solid model.
+<img width="1117" height="772" alt="WhatsApp Image 2026-12-02 at 10 20 13 PM (4)" src="https://github.com/user-attachments/assets/325e700f-d77d-4339-84c1-76952691f2f8" />
 
-8.	Draw another circle 20 diameter and use cut option, to remove the part
 
- 
+8. draw another circle with a diameter of 20 mm on the required face and use the cut option to remove the material.
+<img width="1267" height="835" alt="WhatsApp Image 2026-12-02 at 10 20 14 PM (1)" src="https://github.com/user-attachments/assets/b8edc89d-5741-4827-9bf8-37afd1d65114" />
 
-9.	Draw another circle of diameter 30mm and use cut option to remove (cut -6mm)
-10.	Save the design using Ctrl+S.
-11.	Select Design > Drawing > From Design.
-12.	Choose the drawing type and orientation as Manual and Landscape respectively.
-13.	Place the base view of the bracket on the sheet, add the top and side projected viewsand an isometric view, then add the dimensions.
-OUTPUT:
-<img width="974" height="489" alt="image" src="https://github.com/user-attachments/assets/6f82ada5-f55b-4de9-b645-2a1fec361eef" />
+9. draw another circle with a diameter of 30 mm and use the cut option with a distance of 6 mm to remove the required portion.
 
- 
-<img width="974" height="739" alt="image" src="https://github.com/user-attachments/assets/b69852d9-a2e3-4c9a-8331-177e4177bf16" />
+   [insert screenshot of the solid model after cut operations here]
 
+10. save the design using ctrl + s.
+
+11. select design, then drawing and click on from design.
+
+12. choose the drawing type as manual and orientation as landscape.
+
+13. place the base view of the model on the drawing sheet. add the top view, side projected view and isometric view. finally, add the required dimensions.
+
+   [insert screenshot of the final drawing sheet with views and dimensions here]
+
+## OUTPUT:
+
+[insert screenshot of the final solid model here]
+
+[insert screenshot of the sectioned solid model here]
 
 ## RESULT:
 
-Thus, the cut section for solid model is created.
-
+thus, the solid model was created from the given drawing and the required cut section was created successfully using autodesk fusion 360.
