@@ -33,11 +33,9 @@ REQUIREMENTS:
 
 
 7. use the extrude option to give thickness to the sketch and create the solid model.
-<img width="1117" height="772" alt=" Image 2026-12-02 at 10 20 13 PM (4)" src="https://github.com/user-attachments/assets/325e700f-d77d-4339-84c1-76952691f2f8" />
-
 
 8. draw another circle with a diameter of 20 mm on the required face and use the cut option to remove the material.
-<img width="1267" height="835" alt=" Image 2026-12-02 at 10 20 14 PM (1)" src="https://github.com/user-attachments/assets/b8edc89d-5741-4827-9bf8-37afd1d65114" />
+
 
 9. draw another circle with a diameter of 30 mm and use the cut option with a distance of 6 mm to remove the required portion.
 
@@ -49,7 +47,10 @@ REQUIREMENTS:
 
 13. place the base view of the model on the drawing sheet. add the top view side projected view and isometric view. finally add the required dimensions.
 
-<img width="1038" height="625" alt="WhatsApp Image 2026-12-02 at 10 20 14 PM (4)" src="https://github.com/user-attachments/assets/37d4e455-526d-4314-8fa5-039ef5375536" />
+INPUT :
+
+  <img width="1920" height="1080" alt="Screenshot 2026-12-10 201127" src="https://github.com/user-attachments/assets/9b5b6d7f-d039-4bd3-a92e-35cb2c3b7501" />
+
 
 
 OUTPUT:
